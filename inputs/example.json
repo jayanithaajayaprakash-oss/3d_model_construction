@@ -1,0 +1,12 @@
+{
+  "supports": [
+    {"id":"AB-W","role":"abutment","x_m":1000,"y_m":2000,"cap_top_z_m":42},
+    {"id":"B-04","role":"pier","x_m":1030,"y_m":2000,"cap_top_z_m":42.6},
+    {"id":"AB-E","role":"abutment","x_m":1060,"y_m":2001,"cap_top_z_m":43}
+  ],
+  "spans": [
+    {"id":"Span-2","start":"B-04","end":"AB-E","nominal_m":30.01666203960727},
+    {"id":"Span-1","start":"AB-W","end":"B-04","nominal_m":30}
+  ],
+  "sections":[{"deck_width_m":15.05,"road_width_m":14,"slab_m":0.3,"wear_m":0.054,"crossfall_pct":2.5,"barrier_m":0.525,"girder_depth_m":2.2,"girder_count":4}]
+}

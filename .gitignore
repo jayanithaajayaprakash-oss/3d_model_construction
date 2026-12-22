@@ -1,0 +1,66 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+.venv-*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor settings
+.vscode/
+.idea/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Engineering input documents
+inputs/*
+!inputs/example.csv
+!inputs/example.json
+
+# Excel workbooks and engineering drawings
+*.xlsx
+*.xls
+*.dwg
+*.dxf
+
+# Generated 3D models
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.obj
+*.stl
+
+# Archives and temporary files
+*.zip
+*.log
+*.tmp
+~$*
+
+# Build files
+build/
+dist/
+*.egg-info/

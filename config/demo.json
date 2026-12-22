@@ -1,0 +1,17 @@
+{
+  "dummy_local_cap_top_m": 10,
+  "dummy_pile_diameter_m": 0.85,
+  "dummy_pile_length_m": 8,
+  "dummy_pile_cap_depth_m": 1.6,
+  "dummy_cap_longitudinal_m": 3.3,
+  "dummy_girder_centres_m": [-5.1,-1.7,1.7,5.1],
+  "dummy_bearing_height_m": 0.25,
+  "dummy_bearing_side_m": 0.65,
+  "dummy_pedestal_side_m": 1.0,
+  "dummy_girder_end_inset_m": 0.09,
+  "dummy_flange_width_m": 1.6,
+  "dummy_web_width_m": 0.24,
+  "dummy_lane_count": 4,
+  "dummy_barrier_height_m": 1.12,
+  "dummy_slope_sign": -1
+}
